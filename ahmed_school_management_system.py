@@ -23,6 +23,14 @@ students = [
         "math_marks":94,
         "science_marks":87,
         "parent_password":"sara123"
+    },
+    {
+        "name":"Ahmad",
+        "age":14,
+        "class":"26A",
+        "math_marks":85,
+        "science_marks":99,
+        "parent_password":"ahmad123"  
     }
 ]
 teachers=[
